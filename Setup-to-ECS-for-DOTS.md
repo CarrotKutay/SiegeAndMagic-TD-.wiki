@@ -4,7 +4,7 @@ _for Entities version 0.6.0 preview.24_
 * Mathematics (version 1.1.0)
 * Burst (version 1.3.0 preview.3)
 * MonoCecil (version 0.1.5 preview)
-* Collections (version 0.5.8 preview.8)
+* Collections (version 0.5.2 preview.8)
   * _needed for Jobs_
 * Jobs (version 0.2.5 preview.20)
 * Scriptable Build Pipeline (version 1.6.3 preview)
