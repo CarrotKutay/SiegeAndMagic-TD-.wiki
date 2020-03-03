@@ -1,0 +1,10 @@
+# Packages to install:
+_for Entities version 0.6.0 preview.24_
+
+* Mathematics (version 1.1.0)
+* Burst (version 1.3.0 preview.3)
+* MonoCecil (version 0.1.5 preview)
+* Jobs (version 0.2.5 preview.20)
+* Scriptable Build Pipeline (version 1.6.3 preview)
+* Platforms (version 0.2.1 preview.1)
+* Performance testing API (version 1.3.3 preview)
