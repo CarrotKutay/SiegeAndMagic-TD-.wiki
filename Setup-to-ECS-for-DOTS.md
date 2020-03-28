@@ -13,3 +13,5 @@ _for Entities version 0.6.0 preview.24_
 
 ECS manual:
 https://docs.unity3d.com/Packages/com.unity.entities@0.6/manual/index.html
+
+update: ECS 0.8 preview available and now in use for this project
